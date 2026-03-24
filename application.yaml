@@ -16,6 +16,6 @@ spec:
    syncPolicy:
       syncOptions:
          - CreateNamespace=true
-      autometed:
+      automated:
          selfHeal: true
          prune: true
