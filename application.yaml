@@ -1,0 +1,21 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+   name: myapp-argo-application
+   namespace: argocd
+spec:
+   project: default
+
+   source:
+      repoURL: https://github.com/RadheyMugdal/argocd-tut1
+      targetRevision: HEAD
+      path: kubernetes-config
+   destination:
+      server: https://kubernetes.default.svc
+      namespace: myapp
+   syncPolicy:
+      syncOptions:
+         - CreateNamespace=true
+      autometed:
+         selfHeal: true
+         prune: true
