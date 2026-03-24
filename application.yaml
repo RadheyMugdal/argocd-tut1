@@ -11,7 +11,7 @@ spec:
       targetRevision: HEAD
       path: kubernetes-config
    destination:
-      server: https://kubernetes.default.svc
+      server: https://kubernetes.myapp.svc
       namespace: myapp
    syncPolicy:
       syncOptions:
